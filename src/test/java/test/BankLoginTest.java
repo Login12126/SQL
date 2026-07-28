@@ -54,7 +54,6 @@ public class BankLoginTest {
         verificationPage.verify(verificationcode.getCode());
         verificationPage.verifyErrorNotification("Ошибка! Неверно указан код! Попробуйте ещё раз.");
     }
-
 }
 
 
